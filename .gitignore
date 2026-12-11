@@ -1,0 +1,11 @@
+# Binaires et objets compiles
+*.exe
+*.o
+*.obj
+*.dll
+*.a
+
+# Donnees de jeu generees a l'execution
+data/*.bin
+data/*.txt
+!data/.gitkeep
